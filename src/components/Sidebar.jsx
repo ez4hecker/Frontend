@@ -2,16 +2,16 @@ import { NavLink } from "react-router-dom"
 import logoPic from "../assets/growthinfi_logo.jpeg"
 import {
     Home,
-    Megaphone,
     ShieldCheck,
     Mail,
     Sparkles,
     Globe,
+    CalendarPlus,
     Settings,
 } from "lucide-react"
 
 const NAV_ITEMS = [
-    { to: "/campaign", label: "Campaign", icon: Megaphone },
+    { to: "/bulk-calendar", label: "Bulk Calendar", icon: CalendarPlus },
     { to: "/email-verifier", label: "Email Verifier", icon: ShieldCheck },
     { to: "/ice-breaker", label: "Ice Breaker", icon: Mail },
     { to: "/ai-enrichment", label: "AI Enrichment", icon: Sparkles },

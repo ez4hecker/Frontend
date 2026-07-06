@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom"
-import { Plus, MoreHorizontal } from "lucide-react"
+import { Plus } from "lucide-react"
 
 const CAMPAIGNS = [
     { id: "c1", name: "Test", status: "Active", sent: 1240, replies: 77, updated: "2h ago" },
